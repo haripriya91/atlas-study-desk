@@ -1,0 +1,18 @@
+import type {Lesson} from './content';
+
+export const week56Interviews:Record<number,Lesson['lab']>={
+  4:{
+    question:'Design reliable checkout and catalogue browsing for a small e-commerce system. Where do object storage, SQL, analytics, cache and load balancing belong?',
+    evidence:'Peak browsing 600 RPS; checkout 20 RPS. A tested serving replica handles 84 RPS at the chosen target. Catalogue may be briefly stale, stock reservation must not oversell. Payments and notifications can fail independently. Finance wants nightly sales.',
+    hint:'Start with requirements/assumptions, distinguish read and write authority, estimate capacity, then discuss two failure paths.',
+    answer:'Clarify catalogue freshness, stock/payment invariants, latency/availability, retention and cost. Store public eligible media in object storage/CDN; SQL owns product/catalogue facts and transactional order/inventory state. Browse through a health-aware load balancer and cache-aside for suitable data; estimate 8 serving replicas or 9 provisioned to tolerate one under the measured-capacity assumption, then test DB and pools separately. Checkout uses authenticated stable operation ID, atomic reservation/order/outbox, stable provider payment key and verified ambiguous outcome reconciliation. Publish retryable notification/fulfillment events with deduplication. Analytics uses validated idempotent batch output from durable changes without overloading OLTP. Explain cache outage/stale display, lost payment acknowledgement, backups and metrics.',
+    criteria:['requirements and correctness/freshness split','storage and SQL ownership','capacity estimate and failure headroom','cache/load balancing and DB capacity','idempotent checkout/payment/outbox','analytics isolation, two failures and verification']
+  },
+  5:{
+    question:'Design a field-service application for intermittently connected technicians. How do you protect the API and keep the system responsive while preventing lost or duplicate job updates?',
+    evidence:'1,000 technicians read and edit work orders; dispatcher can reassign while a technician is offline. Attachments are photos. Dashboard shows recent progress. Low-volume team; notification service is optional and sometimes slow.',
+    hint:'Define authoritative state, offline intent, limits, service boundaries, and a clear failure/reconnection strategy.',
+    answer:'Choose a modular monolith/API plus durable worker initially unless separate deployability is justified. SQL owns authorized jobs/versions; private object storage holds verified attachment bytes; local IndexedDB transaction holds draft/outbox and app shell can be cached via service worker. Stable op ID and expected version sent on reconnect; server checks current authorization, state transition and version, applies+dedups atomically, rejects conflicts, returns stored outcome on replay. Dispatcher reads current state and catches up after realtime disconnect. Use authenticated per-tenant/user and global traffic budgets, atomic rate limiter and bounded expensive-work concurrency, 429/retry/backoff. BFF or composition if needed; optional notifications degrade safely using timeout budgets, isolation, breaker/outbox. Measure tail latency, errors and saturation; test duplicate, stale and lost acknowledgement, privacy/access and upload recovery.',
+    criteria:['business boundaries and deployment trade-offs','offline local state and server authority','optimistic version and atomic dedup/replay','attachment/live update paths and authorization','rate/concurrency and retry policy','resilience, metrics and conflict tests']
+  }
+};
