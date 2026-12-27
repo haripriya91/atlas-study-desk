@@ -1,0 +1,54 @@
+import React,{useState} from 'react';
+
+// Week/day indexes follow the existing zero-based lesson routes.
+export const practiceDays:Record<number,number>={6:0,7:0,8:0,9:1,10:1,11:0,12:4};
+
+function QueueDemo(){
+  const [dedup,D]=useState(true),[effects,E]=useState(0),[attempts,A]=useState(0),[ack,K]=useState(false),[message,M]=useState('The broker holds event E101.');
+  function deliver(crash:boolean){
+    if(ack)return;
+    const duplicate=dedup&&effects>0;
+    E(effects+(duplicate?0:1));A(attempts+1);K(!crash);
+    M((duplicate?'Duplicate detected; no new side effect.':'Business change committed.')+(crash?' Worker crashed before acknowledgement. E101 can be redelivered.':' Broker received acknowledgement.'));
+  }
+  return <section className="learning-demo"><h2>Experiment · redelivery after a crash</h2><p>A purchase event is delivered to a worker. Simulate an atomic business update and dedup record, followed by a crash.</p><div className="flow"><span>Broker E101 →</span><span>Worker →</span><span>Business database → ACK</span></div><label className="check"><input type="checkbox" checked={dedup} disabled={attempts>0} onChange={e=>D(e.target.checked)}/> Atomic deduplication enabled</label><p>Delivery attempts: <strong>{attempts}</strong> · Business effects: <strong>{effects}</strong> · Acknowledged: <strong>{ack?'yes':'no'}</strong></p><div className="actions"><button disabled={ack} onClick={()=>deliver(true)}>Commit, then crash</button><button disabled={ack} onClick={()=>deliver(false)}>Deliver and acknowledge</button><button onClick={()=>{E(0);A(0);K(false);M('The broker holds event E101.')}}>Reset</button></div><p role="status">{message}</p><small>Reset and disable deduplication to compare. This models one event and one atomic local update, not an external payment or a live broker.</small></section>
+}
+function NetworkDemo(){
+  const [route,R]=useState(true),[egress,E]=useState(false),[db,D]=useState(false),[result,S]=useState('Choose a path to test.');
+  return <section className="learning-demo"><h2>Experiment · private network paths</h2><p>API replicas are in a private subnet. The database allows only explicitly authorized traffic; internet egress uses an illustrative IPv4 NAT route.</p><div className="flow"><span>Private API →</span><span>Route / rules →</span><span>Database or NAT → internet</span></div><label className="check"><input type="checkbox" checked={route} onChange={e=>R(e.target.checked)}/> Route to database network exists</label><label className="check"><input type="checkbox" checked={db} onChange={e=>D(e.target.checked)}/> Database ingress allows API identity</label><label className="check"><input type="checkbox" checked={egress} onChange={e=>E(e.target.checked)}/> NAT egress route and policy configured</label><div className="actions"><button onClick={()=>S(!route?'Database unreachable: no route.':!db?'Database path exists, but ingress policy denies it.':'Database connection succeeds in this model.')}>Test database</button><button onClick={()=>S(egress?'Outbound internet path succeeds; database is still private.':'No configured internet egress path.')}>Test internet egress</button></div><p role="status">{result}</p><small>Assume DNS, network return path, service health and application credentials are otherwise valid.</small></section>
+}
+function AccessDemo(){
+  const [tenant,T]=useState('A'),[role,R]=useState('viewer'),[resource,U]=useState('A'),[action,A]=useState('read');
+  const allow=tenant===resource&&(action==='read'||role==='editor');
+  return <section className="learning-demo"><h2>Experiment · tenant-aware authorization</h2><p>A signed-in employee has a verified tenant and role. Change the requested ticket and action to see why login alone is not enough.</p><div className="row"><label>Actor tenant <select value={tenant} onChange={e=>T(e.target.value)}><option>A</option><option>B</option></select></label><label>Role <select value={role} onChange={e=>R(e.target.value)}><option>viewer</option><option>editor</option></select></label><label>Ticket tenant <select value={resource} onChange={e=>U(e.target.value)}><option>A</option><option>B</option></select></label><label>Action <select value={action} onChange={e=>A(e.target.value)}><option>read</option><option>edit</option></select></label></div><p role="status"><strong>{allow?'ALLOW':'DENY'}</strong> · {tenant!==resource?'Tenant mismatch.':action==='edit'&&role!=='editor'?'This role cannot edit.':'Tenant and action policy both pass.'}</p><small>Simplified policy; a real service must also verify object-level permissions, session validity and applicable exceptions.</small></section>
+}
+function SloDemo(){
+  const [target,T]=useState(99.9),[failed,F]=useState(1200);
+  const budget=Math.round(1000000*(100-target)/100),remaining=budget-failed;
+  return <section className="learning-demo"><h2>Experiment · error budget</h2><p>One million eligible requests in a 30-day observation window. A request-based availability SLI counts successful eligible requests.</p><div className="row"><label>Target <select value={target} onChange={e=>T(+e.target.value)}><option value={99}>99%</option><option value={99.9}>99.9%</option><option value={99.99}>99.99%</option></select></label><label>Failed requests <input type="number" min="0" max="1000000" value={failed} onChange={e=>F(Math.max(0,Math.min(1000000,Math.floor(+e.target.value||0))))}/></label></div><p>Allowed failures: <strong>{budget.toLocaleString()}</strong> · Actual success: <strong>{((1000000-failed)/10000).toFixed(3)}%</strong></p><p role="status">{remaining>=0?remaining.toLocaleString()+' failures remaining in this window.':Math.abs(remaining).toLocaleString()+' failures beyond the budget.'}</p><small>This is request-based accounting, not an estimate of downtime. A time-based availability objective needs a different SLI.</small></section>
+}
+const chunks=[{id:'p1-v1',tenant:'A',active:false,topic:'refund',text:'Old policy: refund in 60 days.'},{id:'p1-v2',tenant:'A',active:true,topic:'refund',text:'Current policy: refund in 30 days.'},{id:'p2-v1',tenant:'B',active:true,topic:'refund',text:'Tenant B policy: refund in 14 days.'},{id:'p3-v1',tenant:'A',active:true,topic:'delivery',text:'Standard delivery in 3 days.'}];
+function RetrievalDemo(){
+  const [tenant,T]=useState('A'),[topic,Q]=useState('refund');
+  const matched=chunks.filter(c=>c.topic===topic),eligible=matched.filter(c=>c.tenant===tenant&&c.active);
+  return <section className="learning-demo"><h2>Experiment · authorized retrieval</h2><p>Synthetic policy index: topic matching proposes candidates, but only current, authorized chunks may enter the model context.</p><div className="flow"><span>Query →</span><span>Tenant + active version filter →</span><span>Evidence → answer</span></div><div className="row"><label>Verified tenant <select value={tenant} onChange={e=>T(e.target.value)}><option>A</option><option>B</option></select></label><label>Question <select value={topic} onChange={e=>Q(e.target.value)}><option value="refund">Refund policy</option><option value="delivery">Delivery time</option><option value="warranty">Warranty</option></select></label></div><p>Matching candidates: {matched.length} · Eligible evidence: {eligible.length}</p><div role="status">{eligible.length?<ul>{eligible.map(c=><li key={c.id}>{c.text} [Source {c.id}]</li>)}</ul>:<p>No authorized current evidence. Abstain or request clarification.</p>}</div><small>Conceptual keyword match, not a vector search benchmark. Real access filtering must occur before context is returned.</small></section>
+}
+function AgentDemo(){
+  const [tool,T]=useState('read'),[approval,A]=useState(false),[tenant,N]=useState(true),[committed,C]=useState(false),[result,S]=useState('Select a proposed tool call.');
+  function run(){
+    if(!tenant){S('Denied: resource belongs to another tenant.');return}
+    if(tool==='read'){S('Allowed: scoped read-only query. No mutation.');return}
+    if(!approval){S('Denied: write requires explicit approval for this operation.');return}
+    if(committed){S('Operation R101 already committed. Return existing result; no duplicate reservation.');return}
+    C(true);S('Reservation R101 committed. Simulate a retry: the same operation ID cannot reserve twice.');
+  }
+  return <section className="learning-demo"><h2>Experiment · agent tool guardrail</h2><p>The model proposes a tool call. Application code authorizes it before execution; the model cannot grant itself access.</p><div className="flow"><span>Model proposal →</span><span>Policy check →</span><span>Tool executor → result</span></div><label>Tool <select value={tool} onChange={e=>T(e.target.value)}><option value="read">Read offers</option><option value="reserve">Reserve €20 · operation R101</option></select></label><label className="check"><input type="checkbox" checked={tenant} onChange={e=>N(e.target.checked)}/> Resource belongs to verified tenant</label><label className="check"><input type="checkbox" checked={approval} onChange={e=>A(e.target.checked)}/> User approved exact reservation R101</label><div className="actions"><button onClick={run}>Execute proposal / retry</button><button onClick={()=>{C(false);A(false);S('Reset synthetic operation.')}}>Reset</button></div><p role="status">{result}</p><small>Reservations: {committed?1:0}. This omits real transaction and approval-signature implementation.</small></section>
+}
+const rubric=['Requirements and scope','Workload estimates','API and data model','Architecture and request paths','Consistency and scalability','Security and privacy','Reliability and failure recovery','Observability and cost','Trade-offs and communication','Verification and evolution'];
+function InterviewDemo(){
+  const [scores,S]=useState<number[]>(rubric.map(()=>0));
+  return <section className="learning-demo"><h2>Interview self-review · 20 points</h2><p>After your mock, grade each area: 0 = missing, 1 = partial, 2 = explained with evidence or trade-offs. Use the reference rubric below; this is your own score, not a hiring prediction.</p>{rubric.map((item,i)=><label className="check" key={item}>{item} <select aria-label={item} value={scores[i]} onChange={e=>S(prev=>prev.map((n,j)=>i===j?+e.target.value:n))}><option value={0}>0 · Missing</option><option value={1}>1 · Partial</option><option value={2}>2 · Clear</option></select></label>)}<p role="status">Self-assessment: <strong>{scores.reduce((a,b)=>a+b,0)}/20</strong> · Revisit any area scored 0 or 1. Scores reset on navigation; use your notebook to retain the review.</p></section>
+}
+export function WeekPracticeVisual({week}:{week:number}){
+  switch(week){case 6:return <QueueDemo/>;case 7:return <NetworkDemo/>;case 8:return <AccessDemo/>;case 9:return <SloDemo/>;case 10:return <RetrievalDemo/>;case 11:return <AgentDemo/>;case 12:return <InterviewDemo/>;default:return null}
+}

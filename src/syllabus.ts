@@ -692,6 +692,186 @@ export const sourceCatalog:Record<string,Resource> = {
     "Video",
     "IBM Technology — What are Microservices?",
     "https://www.youtube.com/watch?v=CdBtNQZH8a4"
+  ],
+  "SQSDEL": [
+    "Document",
+    "AWS SQS — At-least-once delivery",
+    "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues-at-least-once-delivery.html"
+  ],
+  "SQSVIS": [
+    "Document",
+    "AWS SQS — Visibility timeout",
+    "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html"
+  ],
+  "SQSDLQ": [
+    "Document",
+    "AWS SQS — Dead-letter queues",
+    "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html"
+  ],
+  "VKAFKA": [
+    "Video",
+    "IBM Technology — What is Kafka?",
+    "https://www.youtube.com/watch?v=aj9CDZm0Glc"
+  ],
+  "VKAFTOP": [
+    "Video",
+    "Confluent — Introduction to Event Terms and Roles",
+    "https://www.youtube.com/watch?v=pU9j-kqWpOo"
+  ],
+  "VROUTE": [
+    "Document",
+    "AWS VPC — Route tables",
+    "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html"
+  ],
+  "VNAT": [
+    "Document",
+    "AWS VPC — NAT gateways",
+    "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+  ],
+  "VSG": [
+    "Document",
+    "AWS VPC — Security groups",
+    "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html"
+  ],
+  "VNACL": [
+    "Document",
+    "AWS VPC — Network ACLs",
+    "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html"
+  ],
+  "VVPN": [
+    "Document",
+    "AWS — Site-to-Site VPN",
+    "https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html"
+  ],
+  "VPL": [
+    "Document",
+    "AWS PrivateLink — Concepts",
+    "https://docs.aws.amazon.com/vpc/latest/privatelink/concepts.html"
+  ],
+  "GHASEC": [
+    "Document",
+    "GitHub Actions — Secure use reference",
+    "https://docs.github.com/en/actions/reference/security/secure-use"
+  ],
+  "TFSTATE": [
+    "Document",
+    "HashiCorp Terraform — State",
+    "https://developer.hashicorp.com/terraform/language/state"
+  ],
+  "OIDC": [
+    "Document",
+    "OpenID Connect Core 1.0",
+    "https://openid.net/specs/openid-connect-core-1_0.html"
+  ],
+  "OAUTHBCP": [
+    "Document",
+    "RFC 9700 — OAuth 2.0 security best current practice",
+    "https://www.rfc-editor.org/rfc/rfc9700.html"
+  ],
+  "PASSHASH": [
+    "Document",
+    "OWASP — Password storage cheat sheet",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+  ],
+  "TLSCS": [
+    "Document",
+    "OWASP — Transport layer security cheat sheet",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html"
+  ],
+  "SQLSAFE": [
+    "Document",
+    "OWASP — SQL injection prevention",
+    "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+  ],
+  "SSRFS": [
+    "Document",
+    "OWASP — SSRF prevention",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+  ],
+  "CSRFS": [
+    "Document",
+    "OWASP — CSRF prevention",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html"
+  ],
+  "PGRLS": [
+    "Document",
+    "PostgreSQL 16 — Row security policies",
+    "https://www.postgresql.org/docs/16/ddl-rowsecurity.html"
+  ],
+  "OTELE": [
+    "Document",
+    "OpenTelemetry — Signals",
+    "https://opentelemetry.io/docs/concepts/signals/"
+  ],
+  "SRESLO": [
+    "Book",
+    "Google SRE Workbook — Implementing SLOs",
+    "https://sre.google/workbook/implementing-slos/"
+  ],
+  "SREPOST": [
+    "Book",
+    "Google SRE — Postmortem culture",
+    "https://sre.google/sre-book/postmortem-culture/"
+  ],
+  "FINOPS": [
+    "Document",
+    "FinOps Foundation — Framework",
+    "https://www.finops.org/framework/"
+  ],
+  "AWSBUD": [
+    "Document",
+    "AWS Cost Management — Budgets",
+    "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html"
+  ],
+  "AISO": [
+    "Document",
+    "OpenAI — Structured outputs",
+    "https://developers.openai.com/api/docs/guides/structured-outputs"
+  ],
+  "AITOOL": [
+    "Document",
+    "OpenAI — Function calling",
+    "https://developers.openai.com/api/docs/guides/function-calling"
+  ],
+  "AICACHE": [
+    "Document",
+    "OpenAI — Prompt caching",
+    "https://developers.openai.com/api/docs/guides/prompt-caching"
+  ],
+  "AILAT": [
+    "Document",
+    "OpenAI — Latency optimization",
+    "https://developers.openai.com/api/docs/guides/latency-optimization"
+  ],
+  "AIRATE": [
+    "Document",
+    "OpenAI — Rate limits",
+    "https://developers.openai.com/api/docs/guides/rate-limits"
+  ],
+  "AIDATA": [
+    "Document",
+    "OpenAI — Data controls (review actual contract and settings)",
+    "https://developers.openai.com/api/docs/guides/your-data"
+  ],
+  "LANGGRAPH": [
+    "Document",
+    "LangGraph — Overview",
+    "https://docs.langchain.com/oss/python/langgraph/overview"
+  ],
+  "LANGSMITH": [
+    "Document",
+    "LangSmith — Evaluation",
+    "https://docs.langchain.com/langsmith/evaluation"
+  ],
+  "MCPNOV": [
+    "Document",
+    "MCP specification (2025-11-25 edition)",
+    "https://modelcontextprotocol.io/specification/2025-11-25"
+  ],
+  "PEFT": [
+    "Document",
+    "Hugging Face — PEFT documentation",
+    "https://huggingface.co/docs/peft/index"
   ]
 };
 
@@ -4285,9 +4465,14 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "ARCH",
         "KAFKA",
-        "SRE"
+        "SRE",
+        "SQSDEL",
+        "SQSVIS",
+        "SQSDLQ",
+        "OUTBOX",
+        "VKAFKA"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m11",
@@ -4412,9 +4597,13 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "KAFKA",
         "MIT",
-        "ARCH"
+        "ARCH",
+        "VKAFKA",
+        "VKAFTOP",
+        "OUTBOX",
+        "BIGDATA"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m12",
@@ -4519,9 +4708,11 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "UDS",
         "MIT",
-        "RAFT"
+        "RAFT",
+        "PGREPL",
+        "SRECASC"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m12",
@@ -4647,9 +4838,13 @@ export const syllabus:SyllabusDay[][] = [
         "RAFT",
         "MIT",
         "ARCH",
-        "V09"
+        "V09",
+        "OUTBOX",
+        "BREAKER",
+        "BULKHEAD",
+        "SRECASC"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m12",
@@ -4745,9 +4940,11 @@ export const syllabus:SyllabusDay[][] = [
         "ARCH",
         "TX",
         "AUTH",
-        "KAFKA"
+        "KAFKA",
+        "OUTBOX",
+        "PGISO"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ],
   [
@@ -4861,9 +5058,13 @@ export const syllabus:SyllabusDay[][] = [
         "VPCBASE",
         "AZVNET",
         "GCVPC",
-        "V10"
+        "V10",
+        "VROUTE",
+        "VNAT",
+        "VSG",
+        "VNACL"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m13",
@@ -4974,9 +5175,13 @@ export const syllabus:SyllabusDay[][] = [
         "VPC",
         "AZVNET",
         "GCVPC",
-        "WA"
+        "WA",
+        "VSG",
+        "VNACL",
+        "VVPN",
+        "VPL"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m15",
@@ -5096,9 +5301,11 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "GHA",
         "GHACON",
-        "DOCKER"
+        "DOCKER",
+        "GHASEC",
+        "KDEP"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m15",
@@ -5194,9 +5401,13 @@ export const syllabus:SyllabusDay[][] = [
         "WA",
         "ARCH",
         "KUBE",
-        "GHACON"
+        "GHACON",
+        "TFSTATE",
+        "KDEP",
+        "KPROBE",
+        "GHASEC"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m15",
@@ -5292,9 +5503,13 @@ export const syllabus:SyllabusDay[][] = [
         "WA",
         "CLOUDMAP",
         "GHA",
-        "ARCHGUIDE"
+        "ARCHGUIDE",
+        "VPL",
+        "GHASEC",
+        "AWSBUD",
+        "OUTBOX"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ],
   [
@@ -5442,9 +5657,12 @@ export const syllabus:SyllabusDay[][] = [
         "IAM",
         "AUTH",
         "OWASP",
-        "APISEC"
+        "APISEC",
+        "OIDC",
+        "OAUTHBCP",
+        "PGRLS"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m14",
@@ -5560,9 +5778,12 @@ export const syllabus:SyllabusDay[][] = [
         "OWASP",
         "IAM",
         "VPC",
-        "HTTP"
+        "HTTP",
+        "PASSHASH",
+        "TLSCS",
+        "GHASEC"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m14",
@@ -5668,9 +5889,13 @@ export const syllabus:SyllabusDay[][] = [
         "OWASP",
         "APISEC",
         "CORS",
-        "V11"
+        "V11",
+        "SQLSAFE",
+        "SSRFS",
+        "CSRFS",
+        "AUTH"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m14",
@@ -5786,9 +6011,11 @@ export const syllabus:SyllabusDay[][] = [
         "OWASP",
         "AUTH",
         "IAM",
-        "WA"
+        "WA",
+        "PGRLS",
+        "AIDATA"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m14",
@@ -5884,9 +6111,12 @@ export const syllabus:SyllabusDay[][] = [
         "AUTH",
         "APISEC",
         "OWASP",
-        "WA"
+        "WA",
+        "PGRLS",
+        "S3URL",
+        "TLSCS"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ],
   [
@@ -6033,9 +6263,12 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "OTEL",
         "SRE",
-        "SREW"
+        "SREW",
+        "OTELE",
+        "SREMON",
+        "K6TEST"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m16",
@@ -6166,9 +6399,12 @@ export const syllabus:SyllabusDay[][] = [
         "SRE",
         "SREW",
         "WA",
-        "V12"
+        "V12",
+        "SRESLO",
+        "SREPOST",
+        "PGPITR"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m16",
@@ -6273,9 +6509,12 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "WA",
         "SREW",
-        "CLOUDMAP"
+        "CLOUDMAP",
+        "FINOPS",
+        "AWSBUD",
+        "SRESLO"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m17",
@@ -6380,9 +6619,11 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "AIE",
         "HFLLM",
-        "V13"
+        "V13",
+        "AILAT",
+        "AIDATA"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m17",
@@ -6483,9 +6724,13 @@ export const syllabus:SyllabusDay[][] = [
         "AIE",
         "HFLLM",
         "EVAL",
-        "AISEC"
+        "AISEC",
+        "AISO",
+        "AITOOL",
+        "PEFT",
+        "AIRATE"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ],
   [
@@ -6608,9 +6853,12 @@ export const syllabus:SyllabusDay[][] = [
         "AIE",
         "RETR",
         "HFLLM",
-        "V14"
+        "V14",
+        "S3URL",
+        "AIDATA",
+        "PINE"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m18",
@@ -6725,9 +6973,10 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "RETR",
         "PINE",
-        "AIE"
+        "AIE",
+        "PGINDEX"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m18",
@@ -6827,9 +7076,11 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "EVAL",
         "AIE",
-        "PINE"
+        "PINE",
+        "LANGSMITH",
+        "SREMON"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m18",
@@ -6940,9 +7191,12 @@ export const syllabus:SyllabusDay[][] = [
         "AISEC",
         "RETR",
         "PINE",
-        "EVAL"
+        "EVAL",
+        "AIDATA",
+        "AITOOL",
+        "AIRATE"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m18",
@@ -7028,9 +7282,13 @@ export const syllabus:SyllabusDay[][] = [
         "AIE",
         "RETR",
         "EVAL",
-        "AISEC"
+        "AISEC",
+        "OUTBOX",
+        "S3URL",
+        "AIDATA",
+        "LANGSMITH"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ],
   [
@@ -7173,9 +7431,12 @@ export const syllabus:SyllabusDay[][] = [
         "HFAGENT",
         "AGENT",
         "AIE",
-        "V15"
+        "V15",
+        "AITOOL",
+        "LANGGRAPH",
+        "MCPNOV"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m19",
@@ -7306,9 +7567,13 @@ export const syllabus:SyllabusDay[][] = [
         "AIE",
         "HFLLM",
         "AGENT",
-        "EVAL"
+        "EVAL",
+        "AICACHE",
+        "AILAT",
+        "AIRATE",
+        "FINOPS"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m19",
@@ -7424,9 +7689,11 @@ export const syllabus:SyllabusDay[][] = [
         "AISEC",
         "OWASP",
         "AUTH",
-        "AGENT"
+        "AGENT",
+        "AITOOL",
+        "AIDATA"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m19",
@@ -7562,9 +7829,12 @@ export const syllabus:SyllabusDay[][] = [
         "EVAL",
         "AIE",
         "OTEL",
-        "AISEC"
+        "AISEC",
+        "LANGSMITH",
+        "OTELE",
+        "AISO"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m19",
@@ -7675,9 +7945,14 @@ export const syllabus:SyllabusDay[][] = [
         "AIE",
         "EVAL",
         "AISEC",
-        "WA"
+        "WA",
+        "AISO",
+        "PEFT",
+        "LANGGRAPH",
+        "AIDATA",
+        "AWSBUD"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ],
   [
@@ -7789,9 +8064,11 @@ export const syllabus:SyllabusDay[][] = [
       "sourceIds": [
         "DESIGN",
         "REST",
-        "BBG"
+        "BBG",
+        "S3URL",
+        "RLREDIS"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m21",
@@ -7902,9 +8179,12 @@ export const syllabus:SyllabusDay[][] = [
         "DESIGN",
         "ARCH",
         "MIT",
-        "BBG"
+        "BBG",
+        "OUTBOX",
+        "PGISO",
+        "KSVC"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m21",
@@ -8005,9 +8285,12 @@ export const syllabus:SyllabusDay[][] = [
         "CLOUDMAP",
         "WA",
         "SREW",
-        "ARCH"
+        "ARCH",
+        "VPL",
+        "GHASEC",
+        "SRESLO"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m21",
@@ -8119,9 +8402,13 @@ export const syllabus:SyllabusDay[][] = [
         "RETR",
         "EVAL",
         "AISEC",
-        "HFAGENT"
+        "HFAGENT",
+        "AISO",
+        "AITOOL",
+        "AIDATA",
+        "LANGSMITH"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "module": "m21",
@@ -8162,9 +8449,11 @@ export const syllabus:SyllabusDay[][] = [
         "DESIGN",
         "SREW",
         "EVAL",
-        "ARCH"
+        "ARCH",
+        "SRESLO",
+        "AUTH"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ]
 ];

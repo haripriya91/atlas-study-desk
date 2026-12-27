@@ -1,6 +1,6 @@
 # Atlas Study Desk: source-mapped system design syllabus
 
-**Release 2.8 | 13 weeks, 21 modules, 65 study days, 130 planned hours | 26 December 2026**
+**Release 2.12 | 13 weeks, 21 modules, 65 study days, 130 planned hours | 27 December 2026**
 
 ## How to study
 
@@ -8,7 +8,7 @@ Follow the 5 sessions per week at 120 minutes each: approximately 45 minutes for
 
 **Core/Easy** = understand and explain; **Core/Hard** = apply or debug with evidence; **Advanced/Hard** = recognize purpose, limits and when to use; deeper mastery is optional. Advanced topics are separate from the core time commitment. Some concepts intentionally recur at greater depth.
 
-**Status:** Weeks 1–6 have teaching material, resources, practice and quiz content (30 of 65 lessons). Weeks 7–13 have visible syllabus and reference links; detailed lessons and assessments remain planned. Core topics are the learning target; Advanced topics are optional. No prerequisites are enforced.
+**Status:** All 13 weeks have teaching material, resources, practice and quiz content (65 of 65 lessons). Course material is available for study and review; not independently expert-reviewed. Core topics are the learning target; Advanced topics are optional. No prerequisites are enforced.
 
 ## Reference strategy
 
@@ -22,7 +22,7 @@ The three supplied PDFs were inspected for edition and chapter scope. Book locat
 
 - **Google SRE:** use the free first-edition online book and the separate practical workbook (SRE and SREW in the resource catalog). Roberto Vitillo’s *Understanding Distributed Systems* is an optional additional book (not in the uploaded ZIP); no exact chapter number is asserted.
 
-Chapter references are recommended sections to consult, not a claim that each chapter contains every concept listed. Official documentation supports modern networking, cloud, container, API, security and vendor-specific details. The linked course pages, docs and video listings were located through web research on 24 December 2026; videos were not watched in full and not every practice step has been executed. Use current docs for commands; provider pricing and product names change. Free readings/courses may have optional paid exams, accounts, API or cloud charges.
+Chapter references are recommended sections to consult, not a claim that each chapter contains every concept listed. Official documentation supports modern networking, cloud, container, API, security and vendor-specific details. The linked course pages, docs and video listings were located through web research on 24–27 December 2026; videos were not watched in full and not every practice step has been executed. Use current docs for commands; provider pricing and product names change. Free readings/courses may have optional paid exams, accounts, API or cloud charges.
 
 ## Curriculum at a glance
 
@@ -568,7 +568,7 @@ Module: M10 Application architecture + M20 Architecture case studies. Status: te
 
 #### Day 1. Queues, workers and background jobs — 120 min
 
-Module: M11 Messaging & workers. Status: planned; references accessible.
+Module: M11 Messaging & workers. Status: teaching material available.
 
 - **Core / Easy:** Producer; consumer; broker; queue; worker; background job; cron; FIFO; acknowledgement; dead-letter queue.
 
@@ -580,11 +580,11 @@ Module: M11 Messaging & workers. Status: planned; references accessible.
 
 - **Book reading:** Xu 10; DDIA 11.
 
-- **Resources:** [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [Apache Kafka — Introduction](https://kafka.apache.org/intro/); [Google SRE — First edition, free online](https://sre.google/sre-book/table-of-contents/).
+- **Resources:** [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [Apache Kafka — Introduction](https://kafka.apache.org/intro/); [Google SRE — First edition, free online](https://sre.google/sre-book/table-of-contents/); [AWS SQS — At-least-once delivery](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues-at-least-once-delivery.html); [AWS SQS — Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html); [AWS SQS — Dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html); [IBM Technology — What is Kafka?](https://www.youtube.com/watch?v=aj9CDZm0Glc).
 
 #### Day 2. Events, pub/sub and streams — 120 min
 
-Module: M11 Messaging & workers. Status: planned; references accessible.
+Module: M11 Messaging & workers. Status: teaching material available.
 
 - **Core / Easy:** Topic; subscription; event bus; pub/sub; Kafka; RabbitMQ; producer; consumer group; partition; offset.
 
@@ -596,11 +596,11 @@ Module: M11 Messaging & workers. Status: planned; references accessible.
 
 - **Book reading:** DDIA 4, 11; Xu 10, 11.
 
-- **Resources:** [Apache Kafka — Introduction](https://kafka.apache.org/intro/); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns).
+- **Resources:** [Apache Kafka — Introduction](https://kafka.apache.org/intro/); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [IBM Technology — What is Kafka?](https://www.youtube.com/watch?v=aj9CDZm0Glc); [Confluent — Introduction to Event Terms and Roles](https://www.youtube.com/watch?v=pU9j-kqWpOo); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html); [Microsoft Learn — Big data architectures](https://learn.microsoft.com/en-us/azure/architecture/databases/guide/big-data-architectures).
 
 #### Day 3. Distributed consistency and replication — 120 min
 
-Module: M12 Distributed systems. Status: planned; references accessible.
+Module: M12 Distributed systems. Status: teaching material available.
 
 - **Core / Easy:** Distributed system; network partition; replication; strong/eventual consistency; failure; leader/follower.
 
@@ -612,11 +612,11 @@ Module: M12 Distributed systems. Status: planned; references accessible.
 
 - **Book reading:** DDIA 5, 8, 9; Xu 6.
 
-- **Resources:** [Roberto Vitillo — Understanding Distributed Systems (author site; book purchase may be needed)](https://understandingdistributed.systems/); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [Raft — Consensus algorithm and paper](https://raft.github.io/).
+- **Resources:** [Roberto Vitillo — Understanding Distributed Systems (author site; book purchase may be needed)](https://understandingdistributed.systems/); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [Raft — Consensus algorithm and paper](https://raft.github.io/); [PostgreSQL 16 — Standby servers and replication](https://www.postgresql.org/docs/16/warm-standby.html); [Google SRE — Addressing cascading failures](https://sre.google/sre-book/addressing-cascading-failures/).
 
 #### Day 4. Consensus, transactions and failure recovery — 120 min
 
-Module: M12 Distributed systems. Status: planned; references accessible.
+Module: M12 Distributed systems. Status: teaching material available.
 
 - **Core / Easy:** Leader election; consensus; heartbeat; split brain; retry; timeout; idempotency.
 
@@ -628,11 +628,11 @@ Module: M12 Distributed systems. Status: planned; references accessible.
 
 - **Book reading:** DDIA 7, 8, 9, 11; Xu 6.
 
-- **Resources:** [Raft — Consensus algorithm and paper](https://raft.github.io/); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [MIT distributed systems — Fault tolerance: Raft (1), advanced](https://www.youtube.com/watch?v=64Zp3tzNbpE).
+- **Resources:** [Raft — Consensus algorithm and paper](https://raft.github.io/); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [MIT distributed systems — Fault tolerance: Raft (1), advanced](https://www.youtube.com/watch?v=64Zp3tzNbpE); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html); [Azure Architecture Center — Circuit breaker](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker); [Azure Architecture Center — Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead); [Google SRE — Addressing cascading failures](https://sre.google/sre-book/addressing-cascading-failures/).
 
 #### Day 5. Case study: ITSM and ERP integration — 120 min
 
-Module: M12 Distributed systems + M20 Architecture case studies. Status: planned; references accessible.
+Module: M12 Distributed systems + M20 Architecture case studies. Status: teaching material available.
 
 - **Core / Easy:** Incident; ticket; SLA; procurement; approval; ledger; audit trail.
 
@@ -644,7 +644,7 @@ Module: M12 Distributed systems + M20 Architecture case studies. Status: planned
 
 - **Book reading:** DDIA 7, 9, 11; Xu 10.
 
-- **Resources:** [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [PostgreSQL — Transactions tutorial](https://www.postgresql.org/docs/current/tutorial-transactions.html); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [Apache Kafka — Introduction](https://kafka.apache.org/intro/).
+- **Resources:** [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [PostgreSQL — Transactions tutorial](https://www.postgresql.org/docs/current/tutorial-transactions.html); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [Apache Kafka — Introduction](https://kafka.apache.org/intro/); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html); [PostgreSQL 16 — Transaction isolation](https://www.postgresql.org/docs/16/transaction-iso.html).
 
 
 
@@ -654,7 +654,7 @@ Module: M12 Distributed systems + M20 Architecture case studies. Status: planned
 
 #### Day 1. Virtual networks, subnets and routing — 120 min
 
-Module: M13 Cloud networking. Status: planned; references accessible.
+Module: M13 Cloud networking. Status: teaching material available.
 
 - **Core / Easy:** VPC; VNet; subnet; CIDR; IP range; route table; public/private subnet; network interface; internet gateway; NAT gateway.
 
@@ -666,11 +666,11 @@ Module: M13 Cloud networking. Status: planned; references accessible.
 
 - **Book reading:** DDIA 8 (network failures).
 
-- **Resources:** [AWS — What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html); [AWS — VPC basics](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-subnet-basics.html); [Azure — Virtual Network overview](https://learn.microsoft.com/en-gb/azure/virtual-network/virtual-networks-overview); [Google Cloud — VPC overview](https://docs.cloud.google.com/vpc/docs/overview); [Create a custom VPC on AWS (watch, no paid resources necessary)](https://www.youtube.com/watch?v=AKQ7FdEuWz4).
+- **Resources:** [AWS — What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html); [AWS — VPC basics](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-subnet-basics.html); [Azure — Virtual Network overview](https://learn.microsoft.com/en-gb/azure/virtual-network/virtual-networks-overview); [Google Cloud — VPC overview](https://docs.cloud.google.com/vpc/docs/overview); [Create a custom VPC on AWS (watch, no paid resources necessary)](https://www.youtube.com/watch?v=AKQ7FdEuWz4); [AWS VPC — Route tables](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html); [AWS VPC — NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html); [AWS VPC — Security groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html); [AWS VPC — Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html).
 
 #### Day 2. Connecting and isolating networks — 120 min
 
-Module: M13 Cloud networking. Status: planned; references accessible.
+Module: M13 Cloud networking. Status: teaching material available.
 
 - **Core / Easy:** Firewall; security group; network ACL; segmentation; bastion; SSH; WAF; VPN; DDoS protection.
 
@@ -682,11 +682,11 @@ Module: M13 Cloud networking. Status: planned; references accessible.
 
 - **Book reading:** DDIA 8.
 
-- **Resources:** [AWS — What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html); [Azure — Virtual Network overview](https://learn.microsoft.com/en-gb/azure/virtual-network/virtual-networks-overview); [Google Cloud — VPC overview](https://docs.cloud.google.com/vpc/docs/overview); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html).
+- **Resources:** [AWS — What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html); [Azure — Virtual Network overview](https://learn.microsoft.com/en-gb/azure/virtual-network/virtual-networks-overview); [Google Cloud — VPC overview](https://docs.cloud.google.com/vpc/docs/overview); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [AWS VPC — Security groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html); [AWS VPC — Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html); [AWS — Site-to-Site VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html); [AWS PrivateLink — Concepts](https://docs.aws.amazon.com/vpc/latest/privatelink/concepts.html).
 
 #### Day 3. DevOps, testing and CI/CD — 120 min
 
-Module: M15 DevOps. Status: planned; references accessible.
+Module: M15 DevOps. Status: teaching material available.
 
 - **Core / Easy:** DevOps; SDLC; CI; continuous delivery/deployment; pipeline; artifacts; repository; environment; unit/integration/E2E test; GitHub Actions; Jenkins.
 
@@ -698,11 +698,11 @@ Module: M15 DevOps. Status: planned; references accessible.
 
 - **Book reading:** DDIA 1 (operability).
 
-- **Resources:** [GitHub Actions — Quickstart](https://docs.github.com/en/actions/get-started/quickstart); [GitHub Actions — Core concepts](https://docs.github.com/en/actions/get-started/understand-github-actions); [Docker Learn — Get started with Docker containers](https://docs.docker.com/learn/paths/get-started-with-docker-containers/).
+- **Resources:** [GitHub Actions — Quickstart](https://docs.github.com/en/actions/get-started/quickstart); [GitHub Actions — Core concepts](https://docs.github.com/en/actions/get-started/understand-github-actions); [Docker Learn — Get started with Docker containers](https://docs.docker.com/learn/paths/get-started-with-docker-containers/); [GitHub Actions — Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use); [Kubernetes — Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
 
 #### Day 4. Infrastructure and release strategies — 120 min
 
-Module: M15 DevOps. Status: planned; references accessible.
+Module: M15 DevOps. Status: teaching material available.
 
 - **Core / Easy:** Infrastructure as code; Terraform; CloudFormation; declarative vs imperative; configuration management; immutable infrastructure; rollback.
 
@@ -714,11 +714,11 @@ Module: M15 DevOps. Status: planned; references accessible.
 
 - **Book reading:** DDIA 4; Xu 1.
 
-- **Resources:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [Kubernetes — Learn Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/); [GitHub Actions — Core concepts](https://docs.github.com/en/actions/get-started/understand-github-actions).
+- **Resources:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [Kubernetes — Learn Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/); [GitHub Actions — Core concepts](https://docs.github.com/en/actions/get-started/understand-github-actions); [HashiCorp Terraform — State](https://developer.hashicorp.com/terraform/language/state); [Kubernetes — Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/); [Kubernetes — Startup, readiness and liveness probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/); [GitHub Actions — Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use).
 
 #### Day 5. Case study: deploy a small full-stack app — 120 min
 
-Module: M15 DevOps + M20 Architecture case studies. Status: planned; references accessible.
+Module: M15 DevOps + M20 Architecture case studies. Status: teaching material available.
 
 - **Core / Easy:** Environment; frontend host; API runtime; DB; object store; worker; domain.
 
@@ -730,7 +730,7 @@ Module: M15 DevOps + M20 Architecture case studies. Status: planned; references 
 
 - **Book reading:** Xu 1; DDIA 1.
 
-- **Resources:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Google Cloud — Compare AWS, Azure and Google Cloud services](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison); [GitHub Actions — Quickstart](https://docs.github.com/en/actions/get-started/quickstart); [Azure Architecture Center — Application architecture fundamentals](https://learn.microsoft.com/en-us/azure/architecture/guide/).
+- **Resources:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Google Cloud — Compare AWS, Azure and Google Cloud services](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison); [GitHub Actions — Quickstart](https://docs.github.com/en/actions/get-started/quickstart); [Azure Architecture Center — Application architecture fundamentals](https://learn.microsoft.com/en-us/azure/architecture/guide/); [AWS PrivateLink — Concepts](https://docs.aws.amazon.com/vpc/latest/privatelink/concepts.html); [GitHub Actions — Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use); [AWS Cost Management — Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html).
 
 
 
@@ -740,7 +740,7 @@ Module: M15 DevOps + M20 Architecture case studies. Status: planned; references 
 
 #### Day 1. Identity, authentication and authorization — 120 min
 
-Module: M14 Security. Status: planned; references accessible.
+Module: M14 Security. Status: teaching material available.
 
 - **Core / Easy:** IAM; user; group; role; policy; RBAC; MFA; API key; session; token; access/refresh token; JWT; OAuth 2.0; OIDC; SSO.
 
@@ -752,11 +752,11 @@ Module: M14 Security. Status: planned; references accessible.
 
 - **Book reading:** Xu 3 (design constraints); DDIA 12 (responsibility).
 
-- **Resources:** [AWS — IAM overview](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP API Security Top 10](https://api-security.owasp.org/).
+- **Resources:** [AWS — IAM overview](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP API Security Top 10](https://api-security.owasp.org/); [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html); [RFC 9700 — OAuth 2.0 security best current practice](https://www.rfc-editor.org/rfc/rfc9700.html); [PostgreSQL 16 — Row security policies](https://www.postgresql.org/docs/16/ddl-rowsecurity.html).
 
 #### Day 2. Protect network traffic, secrets and data — 120 min
 
-Module: M14 Security. Status: planned; references accessible.
+Module: M14 Security. Status: teaching material available.
 
 - **Core / Easy:** Encryption at rest/in transit; symmetric/asymmetric encryption; hash; salt; password hashing; KMS; secret manager; secure cookies.
 
@@ -768,11 +768,11 @@ Module: M14 Security. Status: planned; references accessible.
 
 - **Book reading:** DDIA 8, 12.
 
-- **Resources:** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [AWS — IAM overview](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html); [AWS — What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html); [MDN — Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview).
+- **Resources:** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [AWS — IAM overview](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html); [AWS — What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html); [MDN — Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview); [OWASP — Password storage cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html); [OWASP — Transport layer security cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html); [GitHub Actions — Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use).
 
 #### Day 3. Common web and API vulnerabilities — 120 min
 
-Module: M14 Security. Status: planned; references accessible.
+Module: M14 Security. Status: teaching material available.
 
 - **Core / Easy:** OWASP Top 10; broken access control; IDOR; XSS; SQL injection; CSRF; SSRF; CORS; CSP.
 
@@ -784,11 +784,11 @@ Module: M14 Security. Status: planned; references accessible.
 
 - **Book reading:** DDIA 12 (responsibility).
 
-- **Resources:** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP API Security Top 10](https://api-security.owasp.org/); [MDN — Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS); [OWASP API Security Top 10 course (selected sections)](https://www.youtube.com/watch?v=YYe0FdfdgDU).
+- **Resources:** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP API Security Top 10](https://api-security.owasp.org/); [MDN — Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS); [OWASP API Security Top 10 course (selected sections)](https://www.youtube.com/watch?v=YYe0FdfdgDU); [OWASP — SQL injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html); [OWASP — SSRF prevention](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html); [OWASP — CSRF prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html).
 
 #### Day 4. Enterprise security, privacy and governance — 120 min
 
-Module: M14 Security. Status: planned; references accessible.
+Module: M14 Security. Status: teaching material available.
 
 - **Core / Easy:** Threat modelling; attack surface; audit log; vulnerability scan; dependency and supply-chain security; data classification; PII; residency; retention/deletion; GDPR awareness.
 
@@ -800,11 +800,11 @@ Module: M14 Security. Status: planned; references accessible.
 
 - **Book reading:** DDIA 12.
 
-- **Resources:** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [AWS — IAM overview](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html).
+- **Resources:** [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [AWS — IAM overview](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [PostgreSQL 16 — Row security policies](https://www.postgresql.org/docs/16/ddl-rowsecurity.html); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data).
 
 #### Day 5. Case study: secure multi-tenant ITSM/ERP portal — 120 min
 
-Module: M14 Security + M20 Architecture case studies. Status: planned; references accessible.
+Module: M14 Security + M20 Architecture case studies. Status: teaching material available.
 
 - **Core / Easy:** Tenant; identity; employee roles; permission; audit; sensitive attachments.
 
@@ -816,7 +816,7 @@ Module: M14 Security + M20 Architecture case studies. Status: planned; reference
 
 - **Book reading:** DDIA 12; Xu 3.
 
-- **Resources:** [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [OWASP API Security Top 10](https://api-security.owasp.org/); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html).
+- **Resources:** [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [OWASP API Security Top 10](https://api-security.owasp.org/); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [PostgreSQL 16 — Row security policies](https://www.postgresql.org/docs/16/ddl-rowsecurity.html); [AWS S3 — Presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html); [OWASP — Transport layer security cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html).
 
 
 
@@ -826,7 +826,7 @@ Module: M14 Security + M20 Architecture case studies. Status: planned; reference
 
 #### Day 1. Observability and incident diagnosis — 120 min
 
-Module: M16 Reliability & costs. Status: planned; references accessible.
+Module: M16 Reliability & costs. Status: teaching material available.
 
 - **Core / Easy:** Monitoring; observability; logs; metrics; traces; structured logs; aggregation; correlation ID; trace ID; span; APM; dashboard; alert; OpenTelemetry; Prometheus; Grafana; ELK.
 
@@ -838,11 +838,11 @@ Module: M16 Reliability & costs. Status: planned; references accessible.
 
 - **Book reading:** DDIA 1, 8; Xu 1.
 
-- **Resources:** [OpenTelemetry — Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/); [Google SRE — First edition, free online](https://sre.google/sre-book/table-of-contents/); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/).
+- **Resources:** [OpenTelemetry — Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/); [Google SRE — First edition, free online](https://sre.google/sre-book/table-of-contents/); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [OpenTelemetry — Signals](https://opentelemetry.io/docs/concepts/signals/); [Google SRE — Monitoring distributed systems](https://sre.google/sre-book/monitoring-distributed-systems/); [Grafana k6 — Load testing types](https://grafana.com/docs/k6/latest/testing-guides/test-types/).
 
 #### Day 2. Reliability, availability and recovery — 120 min
 
-Module: M16 Reliability & costs. Status: planned; references accessible.
+Module: M16 Reliability & costs. Status: teaching material available.
 
 - **Core / Easy:** SRE; availability; redundancy; fault tolerance; SPOF; failover; active-active/passive; SLI/SLO/SLA; error budget; MTTR/MTBF; runbook; incident; postmortem.
 
@@ -854,11 +854,11 @@ Module: M16 Reliability & costs. Status: planned; references accessible.
 
 - **Book reading:** DDIA 1, 5, 8; Xu 1.
 
-- **Resources:** [Google SRE — First edition, free online](https://sre.google/sre-book/table-of-contents/); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [SREcon — Service levels and error budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I).
+- **Resources:** [Google SRE — First edition, free online](https://sre.google/sre-book/table-of-contents/); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [SREcon — Service levels and error budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I); [Google SRE Workbook — Implementing SLOs](https://sre.google/workbook/implementing-slos/); [Google SRE — Postmortem culture](https://sre.google/sre-book/postmortem-culture/); [PostgreSQL 16 — Point-in-time recovery](https://www.postgresql.org/docs/16/continuous-archiving.html).
 
 #### Day 3. Case study: reliability and cloud cost review — 120 min
 
-Module: M16 Reliability & costs + M20 Architecture case studies. Status: planned; references accessible.
+Module: M16 Reliability & costs + M20 Architecture case studies. Status: teaching material available.
 
 - **Core / Easy:** FinOps; billing; compute/storage/egress; on-demand; reserved capacity; spot; rightsizing; cost tags; budgets and alerts.
 
@@ -870,11 +870,11 @@ Module: M16 Reliability & costs + M20 Architecture case studies. Status: planned
 
 - **Book reading:** Xu 2; DDIA 1.
 
-- **Resources:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [Google Cloud — Compare AWS, Azure and Google Cloud services](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison).
+- **Resources:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [Google Cloud — Compare AWS, Azure and Google Cloud services](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison); [FinOps Foundation — Framework](https://www.finops.org/framework/); [AWS Cost Management — Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html); [Google SRE Workbook — Implementing SLOs](https://sre.google/workbook/implementing-slos/).
 
 #### Day 4. LLM fundamentals: model, tokens and inference — 120 min
 
-Module: M17 LLM fundamentals. Status: planned; references accessible.
+Module: M17 LLM fundamentals. Status: teaching material available.
 
 - **Core / Easy:** AI vs ML vs deep learning; generative AI; foundation model; LLM; multimodal model; training vs inference; token; tokenization; context window; model provider.
 
@@ -886,11 +886,11 @@ Module: M17 LLM fundamentals. Status: planned; references accessible.
 
 - **Book reading:** AIE 1, 2.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [Andrej Karpathy — Intro to large language models](https://www.youtube.com/watch?v=zjkBMFhNj_g).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [Andrej Karpathy — Intro to large language models](https://www.youtube.com/watch?v=zjkBMFhNj_g); [OpenAI — Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data).
 
 #### Day 5. Build a simple AI API — 120 min
 
-Module: M17 LLM fundamentals. Status: planned; references accessible.
+Module: M17 LLM fundamentals. Status: teaching material available.
 
 - **Core / Easy:** System/user prompts; message roles; prompt engineering; structured output; model API; streaming; tool calling preview.
 
@@ -902,7 +902,7 @@ Module: M17 LLM fundamentals. Status: planned; references accessible.
 
 - **Book reading:** AIE 2, 3, 5, 7, 9.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [OpenAI — Structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs); [OpenAI — Function calling](https://developers.openai.com/api/docs/guides/function-calling); [Hugging Face — PEFT documentation](https://huggingface.co/docs/peft/index); [OpenAI — Rate limits](https://developers.openai.com/api/docs/guides/rate-limits).
 
 
 
@@ -912,7 +912,7 @@ Module: M17 LLM fundamentals. Status: planned; references accessible.
 
 #### Day 1. RAG: ingestion and document lifecycle — 120 min
 
-Module: M18 RAG & retrieval. Status: planned; references accessible.
+Module: M18 RAG & retrieval. Status: teaching material available.
 
 - **Core / Easy:** Retrieval-augmented generation; source; ingestion; parsing; OCR; chunk; chunk size/overlap; metadata; embedding; dimensions; vector store.
 
@@ -924,11 +924,11 @@ Module: M18 RAG & retrieval. Status: planned; references accessible.
 
 - **Book reading:** AIE 6, 8; DDIA 11.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [IBM Technology — What is retrieval-augmented generation?](https://www.youtube.com/watch?v=T-D1OfcDW1M).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [IBM Technology — What is retrieval-augmented generation?](https://www.youtube.com/watch?v=T-D1OfcDW1M); [AWS S3 — Presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search).
 
 #### Day 2. Retrieval, indexes and context — 120 min
 
-Module: M18 RAG & retrieval. Status: planned; references accessible.
+Module: M18 RAG & retrieval. Status: teaching material available.
 
 - **Core / Easy:** Semantic search; vector similarity; cosine similarity; keyword search; BM25; top-k; metadata filter; context construction.
 
@@ -940,11 +940,11 @@ Module: M18 RAG & retrieval. Status: planned; references accessible.
 
 - **Book reading:** AIE 6; DDIA 3.
 
-- **Resources:** [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md).
+- **Resources:** [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [PostgreSQL 16 — Indexes](https://www.postgresql.org/docs/16/indexes.html).
 
 #### Day 3. RAG quality, evaluation and debugging — 120 min
 
-Module: M18 RAG & retrieval. Status: planned; references accessible.
+Module: M18 RAG & retrieval. Status: teaching material available.
 
 - **Core / Easy:** Hallucination; faithfulness/groundedness; answer relevance; retrieval relevance; golden dataset; human review.
 
@@ -956,11 +956,11 @@ Module: M18 RAG & retrieval. Status: planned; references accessible.
 
 - **Book reading:** AIE 3, 4, 6; DDIA 1.
 
-- **Resources:** [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search).
+- **Resources:** [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search); [LangSmith — Evaluation](https://docs.langchain.com/langsmith/evaluation); [Google SRE — Monitoring distributed systems](https://sre.google/sre-book/monitoring-distributed-systems/).
 
 #### Day 4. RAG architecture, security and operations — 120 min
 
-Module: M18 RAG & retrieval. Status: planned; references accessible.
+Module: M18 RAG & retrieval. Status: teaching material available.
 
 - **Core / Easy:** Retrieval service; embeddings API; vector DB; metadata store; source links; refresh job; caching.
 
@@ -972,11 +972,11 @@ Module: M18 RAG & retrieval. Status: planned; references accessible.
 
 - **Book reading:** AIE 5, 6, 9, 10.
 
-- **Resources:** [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices).
+- **Resources:** [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [Pinecone — Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data); [OpenAI — Function calling](https://developers.openai.com/api/docs/guides/function-calling); [OpenAI — Rate limits](https://developers.openai.com/api/docs/guides/rate-limits).
 
 #### Day 5. Case study: enterprise knowledge assistant — 120 min
 
-Module: M18 RAG & retrieval + M20 Architecture case studies. Status: planned; references accessible.
+Module: M18 RAG & retrieval + M20 Architecture case studies. Status: teaching material available.
 
 - **Core / Easy:** Upload; indexing; retrieval; model gateway; generated answer; citation.
 
@@ -988,7 +988,7 @@ Module: M18 RAG & retrieval + M20 Architecture case studies. Status: planned; re
 
 - **Book reading:** AIE 3, 4, 5, 6, 9, 10; DDIA 1.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html); [AWS S3 — Presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data); [LangSmith — Evaluation](https://docs.langchain.com/langsmith/evaluation).
 
 
 
@@ -998,7 +998,7 @@ Module: M18 RAG & retrieval + M20 Architecture case studies. Status: planned; re
 
 #### Day 1. Workflows, agents and tools — 120 min
 
-Module: M19 Agents & production AI. Status: planned; references accessible.
+Module: M19 Agents & production AI. Status: teaching material available.
 
 - **Core / Easy:** Workflow vs agent; intent classifier; router; orchestrator; tool; tool calling; planning/execution; state; graph; state machine; short/long-term memory; conversation history.
 
@@ -1010,11 +1010,11 @@ Module: M19 Agents & production AI. Status: planned; references accessible.
 
 - **Book reading:** AIE 5, 6, 10.
 
-- **Resources:** [Hugging Face — Agents course](https://huggingface.co/learn/agents-course/en/unit0/introduction); [OpenAI — Agents guide](https://developers.openai.com/api/docs/guides/agents); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — Welcome to the agents course](https://www.youtube.com/watch?v=iLVyYDbdSmM).
+- **Resources:** [Hugging Face — Agents course](https://huggingface.co/learn/agents-course/en/unit0/introduction); [OpenAI — Agents guide](https://developers.openai.com/api/docs/guides/agents); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — Welcome to the agents course](https://www.youtube.com/watch?v=iLVyYDbdSmM); [OpenAI — Function calling](https://developers.openai.com/api/docs/guides/function-calling); [LangGraph — Overview](https://docs.langchain.com/oss/python/langgraph/overview); [MCP specification (2025-11-25 edition)](https://modelcontextprotocol.io/specification/2025-11-25).
 
 #### Day 2. Model gateway and inference performance — 120 min
 
-Module: M19 Agents & production AI. Status: planned; references accessible.
+Module: M19 Agents & production AI. Status: teaching material available.
 
 - **Core / Easy:** Model gateway; routing; fallback; retry; timeout; model serving; GPU inference; streaming; TTFT; tokens/sec; RPM/TPM; token budget.
 
@@ -1026,11 +1026,11 @@ Module: M19 Agents & production AI. Status: planned; references accessible.
 
 - **Book reading:** AIE 2, 9, 10.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [OpenAI — Agents guide](https://developers.openai.com/api/docs/guides/agents); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [Hugging Face — LLM course](https://huggingface.co/learn/llm-course/chapter1/1); [OpenAI — Agents guide](https://developers.openai.com/api/docs/guides/agents); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OpenAI — Prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching); [OpenAI — Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization); [OpenAI — Rate limits](https://developers.openai.com/api/docs/guides/rate-limits); [FinOps Foundation — Framework](https://www.finops.org/framework/).
 
 #### Day 3. AI security and guardrails — 120 min
 
-Module: M19 Agents & production AI. Status: planned; references accessible.
+Module: M19 Agents & production AI. Status: teaching material available.
 
 - **Core / Easy:** Guardrail; input/output validation; moderation; prompt injection; jailbreak; PII redaction; tool permission; sandbox; exfiltration risk.
 
@@ -1042,11 +1042,11 @@ Module: M19 Agents & production AI. Status: planned; references accessible.
 
 - **Book reading:** AIE 5, 6, 10.
 
-- **Resources:** [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [OpenAI — Agents guide](https://developers.openai.com/api/docs/guides/agents).
+- **Resources:** [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html); [OpenAI — Agents guide](https://developers.openai.com/api/docs/guides/agents); [OpenAI — Function calling](https://developers.openai.com/api/docs/guides/function-calling); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data).
 
 #### Day 4. AI evaluation and LLMOps — 120 min
 
-Module: M19 Agents & production AI. Status: planned; references accessible.
+Module: M19 Agents & production AI. Status: teaching material available.
 
 - **Core / Easy:** Golden dataset; hallucination; relevance; groundedness; model/prompt version; trace; latency; cost; drift; MLOps/LLMOps.
 
@@ -1058,11 +1058,11 @@ Module: M19 Agents & production AI. Status: planned; references accessible.
 
 - **Book reading:** AIE 3, 4, 8, 10.
 
-- **Resources:** [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenTelemetry — Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications).
+- **Resources:** [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenTelemetry — Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [LangSmith — Evaluation](https://docs.langchain.com/langsmith/evaluation); [OpenTelemetry — Signals](https://opentelemetry.io/docs/concepts/signals/); [OpenAI — Structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs).
 
 #### Day 5. Production AI architecture and release readiness — 120 min
 
-Module: M19 Agents & production AI. Status: planned; references accessible.
+Module: M19 Agents & production AI. Status: teaching material available.
 
 - **Core / Easy:** Ingestion workers; prompt registry; evaluation pipeline; monitoring; fallback; provider quota; feedback loop.
 
@@ -1074,7 +1074,7 @@ Module: M19 Agents & production AI. Status: planned; references accessible.
 
 - **Book reading:** AIE 7, 8, 9, 10; DDIA 1.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [OpenAI — Structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs); [Hugging Face — PEFT documentation](https://huggingface.co/docs/peft/index); [LangGraph — Overview](https://docs.langchain.com/oss/python/langgraph/overview); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data); [AWS Cost Management — Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html).
 
 
 
@@ -1084,7 +1084,7 @@ Module: M19 Agents & production AI. Status: planned; references accessible.
 
 #### Day 1. Interview method and compact designs — 120 min
 
-Module: M21 System design interviews. Status: planned; references accessible.
+Module: M21 System design interviews. Status: teaching material available.
 
 - **Core / Easy:** Requirements clarification; assumptions; scope; constraints; estimates; HLD; API; data model; bottleneck; trade-off.
 
@@ -1096,11 +1096,11 @@ Module: M21 System design interviews. Status: planned; references accessible.
 
 - **Book reading:** Xu 2, 3, 4, 7, 8, 15.
 
-- **Resources:** [ByteByteGo — Step-by-step system design interview guide](https://blog.bytebytego.com/p/ep46-step-by-step-guide-on-system); [Microsoft Learn — Web API design best practices](https://learn.microsoft.com/en-sg/azure/architecture/best-practices/api-design); [ByteByteGo video channel (select the current design topic)](https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw).
+- **Resources:** [ByteByteGo — Step-by-step system design interview guide](https://blog.bytebytego.com/p/ep46-step-by-step-guide-on-system); [Microsoft Learn — Web API design best practices](https://learn.microsoft.com/en-sg/azure/architecture/best-practices/api-design); [ByteByteGo video channel (select the current design topic)](https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw); [AWS S3 — Presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html); [Redis — Rate limiting tutorial](https://redis.io/tutorials/howtos/ratelimiting/).
 
 #### Day 2. Full-stack design interview scenarios — 120 min
 
-Module: M21 System design interviews. Status: planned; references accessible.
+Module: M21 System design interviews. Status: teaching material available.
 
 - **Core / Easy:** Checkout; search autocomplete; ticket booking; news feed; chat; notifications; job scheduler.
 
@@ -1112,11 +1112,11 @@ Module: M21 System design interviews. Status: planned; references accessible.
 
 - **Book reading:** Xu 5, 6, 9–15; DDIA 5–9, 11.
 
-- **Resources:** [ByteByteGo — Step-by-step system design interview guide](https://blog.bytebytego.com/p/ep46-step-by-step-guide-on-system); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [ByteByteGo video channel (select the current design topic)](https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw).
+- **Resources:** [ByteByteGo — Step-by-step system design interview guide](https://blog.bytebytego.com/p/ep46-step-by-step-guide-on-system); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [MIT 6.5840 — Distributed Systems (open course material, advanced)](https://pdos.csail.mit.edu/6.5840/); [ByteByteGo video channel (select the current design topic)](https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw); [AWS Prescriptive Guidance — Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html); [PostgreSQL 16 — Transaction isolation](https://www.postgresql.org/docs/16/transaction-iso.html); [Kubernetes — Services](https://kubernetes.io/docs/concepts/services-networking/service/).
 
 #### Day 3. Enterprise and cloud interview scenarios — 120 min
 
-Module: M21 System design interviews. Status: planned; references accessible.
+Module: M21 System design interviews. Status: teaching material available.
 
 - **Core / Easy:** Field service; offline sync; ITSM; ERP; deployment; cloud equivalents.
 
@@ -1128,11 +1128,11 @@ Module: M21 System design interviews. Status: planned; references accessible.
 
 - **Book reading:** Xu 1, 3; DDIA 7–9; Google SRE.
 
-- **Resources:** [Google Cloud — Compare AWS, Azure and Google Cloud services](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns).
+- **Resources:** [Google Cloud — Compare AWS, Azure and Google Cloud services](https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison); [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [AWS PrivateLink — Concepts](https://docs.aws.amazon.com/vpc/latest/privatelink/concepts.html); [GitHub Actions — Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use); [Google SRE Workbook — Implementing SLOs](https://sre.google/workbook/implementing-slos/).
 
 #### Day 4. AI system design interviews — 120 min
 
-Module: M21 System design interviews. Status: planned; references accessible.
+Module: M21 System design interviews. Status: teaching material available.
 
 - **Core / Easy:** Chatbot with history; PDF Q&A; RAG pipeline; extraction; agent; gateway; eval platform.
 
@@ -1144,11 +1144,11 @@ Module: M21 System design interviews. Status: planned; references accessible.
 
 - **Book reading:** AIE 3–6, 9–10.
 
-- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [Hugging Face — Agents course](https://huggingface.co/learn/agents-course/en/unit0/introduction).
+- **Resources:** [Chip Huyen — Official AI Engineering companion and resource list](https://github.com/chiphuyen/aie-book/blob/main/resources.md); [OpenAI — Retrieval guide](https://developers.openai.com/api/docs/guides/retrieval); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [OWASP — Top 10 for LLM applications](https://owasp.org/projects/top-10-for-large-language-model-applications); [Hugging Face — Agents course](https://huggingface.co/learn/agents-course/en/unit0/introduction); [OpenAI — Structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs); [OpenAI — Function calling](https://developers.openai.com/api/docs/guides/function-calling); [OpenAI — Data controls (review actual contract and settings)](https://developers.openai.com/api/docs/guides/your-data); [LangSmith — Evaluation](https://docs.langchain.com/langsmith/evaluation).
 
 #### Day 5. Final assessment and next learning plan — 120 min
 
-Module: M21 System design interviews. Status: planned; references accessible.
+Module: M21 System design interviews. Status: teaching material available.
 
 - **Core / Easy:** Review requirements, APIs, data, network and infrastructure.
 
@@ -1160,7 +1160,7 @@ Module: M21 System design interviews. Status: planned; references accessible.
 
 - **Book reading:** Xu 3, 16; DDIA 12; AIE 10.
 
-- **Resources:** [ByteByteGo — Step-by-step system design interview guide](https://blog.bytebytego.com/p/ep46-step-by-step-guide-on-system); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns).
+- **Resources:** [ByteByteGo — Step-by-step system design interview guide](https://blog.bytebytego.com/p/ep46-step-by-step-guide-on-system); [Google — The Site Reliability Workbook (free online)](https://sre.google/workbook/table-of-contents/); [OpenAI — Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices); [Azure Architecture Center — Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns); [Google SRE Workbook — Implementing SLOs](https://sre.google/workbook/implementing-slos/); [OWASP — Authorization cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html).
 
 
 
@@ -1194,7 +1194,7 @@ Every delivered module should have an overview, daily lessons with topic diagram
 
 ## Priority route for an interview before the course is finished
 
-Use Week 1 for the design method, Week 2 for APIs/authentication, Week 4 for DB/index/transactions, Week 5 for scaling/cache, Week 7 for queues and consistency, Week 8 for cloud networking/DevOps, Week 9 for security, and Weeks 10–12 for SRE, LLM/RAG/agents. For weeks still planned, use the linked reference material directly; do not wait for a completion gate. Week 13 collects mock scenarios.
+Use Week 1 for the design method, Week 2 for APIs/authentication, Week 4 for DB/index/transactions, Week 5 for scaling/cache, Week 7 for queues and consistency, Week 8 for cloud networking/DevOps, Week 9 for security, and Weeks 10–12 for SRE, LLM/RAG/agents. Every week is available; use the linked reference material and lesson views directly without a completion gate. Week 13 collects mock scenarios.
 
 ## Resource catalog (by reference ID)
 
